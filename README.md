@@ -1,16 +1,17 @@
 <!---->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=600&lines=Hi!+I'm+dhruvs-07+%F0%9F%91%8B" alt="Android & Mobile App Developer, KDE Plasma Desktop Themer, Terminal & Shell Enthusiast, Git & Open Source Builder" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=600&lines=Hi!+I'm+Dhruvs-07+%F0%9F%91%8B" alt="Android & Mobile App Developer, KDE Plasma Desktop Themer, Terminal & Shell Enthusiast, Git & Open Source Builder" />
 </p>
 
 <p align="center">
   <a href="https://github.com/dhruvs-07?tab=followers"><img src="https://img.shields.io/github/followers/dhruvs-07?color=B026FF&label=FOLLOWERS&style=for-the-badge&logo=github&logoColor=black" alt="GitHub followers" /></a>
   <a href="https://github.com/dhruvs-07"><img src="https://img.shields.io/badge/WEBSITE-yoursite.dev-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Website: yoursite.dev" /></a>
-  <img src="https://img.shields.io/badge/STATUS-BUILDING-FF2E97?style=for-the-badge&logo=statuspage&logoColor=black" alt="Status: building" />
-</p>
 
-> <em>✏️ A one-line intro about you.</em>
+
+> <em> Cybersecurity Student | Developer | Digital Forensics Enthusiast
+
+"Think deeper. Break limits. Build smarter. Leave no trace unexplored."</em>
 
 ---
 
