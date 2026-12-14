@@ -1,111 +1,55 @@
-## `> SYSTEM ONLINE_`
+##> SYSTEM ONLINE_
 
 <div align="center">
 
-# `DHruvs-07`
+# dhruvs-07
 
-### `Cybersecurity Student | Developer | Digital Forensics Enthusiast`
+> Cybersecurity Student | Developer | Digital Forensics Enthusiast
 
-**"Think deeper. Break limits. Build smarter. Leave no trace unexplored."**
+"Think deeper. Break limits. Build smarter. Leave no trace unexplored."
 
-<p>
-  <img src="https://www.gitskins.com/api/section/hero?username=dhruvs-07&theme=matrix&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F276538232%3Fv%3D4" alt="Profile banner" />
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=dhruvs-07&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F276538232%3Fv%3D4" alt="dhruvs-07 hero visual" />
 </p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-dhruvs--07-39FF14?style=for-the-badge&logo=github&logoColor=black)](https://github.com/dhruvs-07)
-[![Email](https://img.shields.io/badge/Email-Contact-39FF14?style=for-the-badge&logo=gmail&logoColor=black)](mailto:dhruvjain.cse@gmail.com)
-
 </div>
 
----
+## The current loop
 
-## `whoami`
+> Building useful things and learning in public.
 
-```bash
-$ whoami
-Dhruv Jain
+- 👥 **0** followers · **0** following
 
-$ role
-Cybersecurity Student & Developer
+*Small, useful work over vague claims.*
 
-$ interests
-Digital Forensics | Cybersecurity | Ethical Hacking
+## Things I’m building
 
-$ mindset
-Learn. Build. Investigate. Repeat.
-```
+<table>
+<tr><td width="32%"><b><a href="https://github.com/Dhruvs-07/Dhruvs-07">Dhruvs-07</a></b></td><td>A selected project from this GitHub profile.<br/><sub>open source · 0 stars</sub></td></tr>
+</table>
 
-I'm a cybersecurity student passionate about understanding how systems work, identifying vulnerabilities, and exploring the world of digital forensics.
+## Signals
 
-Currently focused on strengthening my technical skills, building practical projects, and learning through hands-on experience.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=dhruvs-07&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F276538232%3Fv%3D4" alt="dhruvs-07 stats visual" />
+</p>
 
-## `> current_mission`
+<p><code>2 contributions</code> · <code>1 day streak</code></p>
 
-- 🔐 Exploring Cybersecurity & Ethical Hacking
-- 🕵️ Learning Digital Forensics & Incident Response
-- 💻 Developing programming and technical skills
-- 🐧 Exploring Linux and security tools
-- 🚀 Building projects and documenting my learning journey
+## The shipping calendar
 
-## `> tech_stack`
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=dhruvs-07&theme=satan" alt="dhruvs-07 contribution activity" />
+</p>
 
-**Areas of interest**
+## Work with me
 
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-111111?style=flat-square&logo=hackthebox&logoColor=39FF14)
-![Digital Forensics](https://img.shields.io/badge/Digital_Forensics-111111?style=flat-square&logo=protondrive&logoColor=39FF14)
-![Ethical Hacking](https://img.shields.io/badge/Ethical_Hacking-111111?style=flat-square&logo=kalilinux&logoColor=39FF14)
-![Networking](https://img.shields.io/badge/Networking-111111?style=flat-square&logo=cisco&logoColor=39FF14)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=dhruvs-07&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F276538232%3Fv%3D4" alt="dhruvs-07 social visual" />
+</p>
 
-**Tools & Technologies**
-
-![Linux](https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=39FF14)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-111111?style=flat-square&logo=kalilinux&logoColor=39FF14)
-![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=39FF14)
-![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=39FF14)
-![GitHub](https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=39FF14)
-
-## `> featured_projects`
-
-| Project | Description |
-|:---|:---|
-| [Dhruvs-07](https://github.com/Dhruvs-07/Dhruvs-07) | Personal GitHub profile and development journey |
-
-*More projects coming soon. Building in progress...*
-
-## `> github_stats`
-
-<div align="center">
-
-<img src="https://www.gitskins.com/api/section/stats?username=dhruvs-07&theme=matrix&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F276538232%3Fv%3D4" alt="GitHub statistics" />
-
-<img src="https://www.gitskins.com/api/section/heatmap?username=dhruvs-07&theme=matrix" alt="GitHub contribution activity" />
-
-</div>
-
-## `> connect_with_me`
-
-<div align="center">
-
-**Have an idea, collaboration opportunity, or just want to connect?**
-
-<a href="https://github.com/dhruvs-07">
-  <img src="https://img.shields.io/badge/GitHub-View_Profile-39FF14?style=for-the-badge&logo=github&logoColor=black" alt="GitHub Profile" />
-</a>
-
+<a href="https://github.com/dhruvs-07">GitHub</a>
 <a href="mailto:dhruvjain.cse@gmail.com">
   <img src="https://img.shields.io/badge/Email-dhruvjain.cse%40gmail.com-39FF14?style=for-the-badge&logo=gmail&logoColor=black" alt="Email Me" />
 </a>
-
-</div>
-
----
-
-<div align="center">
-
-### `> END OF TRANSMISSION_`
-
-**Stay curious. Stay disciplined. Keep building.**
-
-`dhruvs-07` · 2026
-
-</div>
+<p align="center"><sub>dhruvs-07 · Indie hacker profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
