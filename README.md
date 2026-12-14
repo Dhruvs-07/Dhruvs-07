@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/dhruvs-07?tab=followers"><img src="https://img.shields.io/github/followers/dhruvs-07?color=B026FF&label=FOLLOWERS&style=for-the-badge&logo=github&logoColor=black" alt="GitHub followers" /></a>
+  <a href="mailto:dhruvjain.cse@gmail.com">   <img src="https://img.shields.io/badge/Email-dhruvjain.cse%40gmail.com-39FF14?style=for-the-badge&logo=gmail&logoColor=black" alt="Email Me" /> </a>
   <a href="https://github.com/dhruvs-07"><img src="https://img.shields.io/badge/WEBSITE-yoursite.dev-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Website: yoursite.dev" /></a>
 
 
